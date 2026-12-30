@@ -1,7 +1,6 @@
 ## Agile-Practical-Batch-A
 It contains practical Assignments,Projects
-## Project title 
-## Hotel Management System
+## Project title - Hotel Management System
 
 ## Team members
 Person 1
